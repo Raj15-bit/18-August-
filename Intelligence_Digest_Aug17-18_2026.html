@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Normal Guy — Intelligence Digest — August 17-18, 2026</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--panel2:#0f141c;--sidebar:#010409;--text:#e6edf3;--body:#c9d1d9;--muted:#8b949e;--border:#30363d;--border2:#21262d;--link:#58a6ff;--up:#3fb950;--down:#f85149;--flat:#d29922;--thbg:#161b22}
+html[data-theme="light"]{--bg:#ffffff;--panel:#f6f8fa;--panel2:#eef1f4;--sidebar:#f6f8fa;--text:#1f2328;--body:#33393f;--muted:#57606a;--border:#d0d7de;--border2:#e2e6ea;--link:#0969da;--up:#1a7f37;--down:#cf222e;--flat:#9a6700;--thbg:#eef1f4}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,sans-serif;line-height:1.75;font-size:15px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+.sidebar{position:fixed;top:0;left:0;width:272px;height:100vh;background:var(--sidebar);border-right:1px solid var(--border);overflow-y:auto;padding:24px 20px 40px;z-index:100}
+.sb-brand{display:flex;align-items:center;gap:10px;padding:0 0 18px;margin:0 0 16px;border-bottom:1px solid var(--border2)}
+.sb-brand img{width:40px;height:auto}
+.sb-brand .sb-title{font-size:11px;font-weight:700;color:var(--text);letter-spacing:.5px;text-transform:uppercase;line-height:1.3}
+.sb-brand .sb-sub{font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.sidebar h3{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:0 0 14px}
+.sidebar ol{list-style:none;counter-reset:toc}
+.sidebar li{counter-increment:toc;margin:0 0 6px}
+.sidebar li a{display:flex;align-items:baseline;gap:8px;font-size:12.5px;color:var(--body);padding:4px 0;transition:color .15s}
+.sidebar li a:hover{color:var(--link);text-decoration:none}
+.toc-num{font-size:10px;font-weight:700;color:var(--muted);min-width:18px}
+.sidebar .sep{border:none;border-top:1px solid var(--border2);margin:12px 0}
+.main{margin-left:272px;max-width:920px;padding:48px 40px 90px}
+.masthead{display:flex;align-items:center;gap:22px;margin:0 0 16px}
+.masthead h1{margin:0;font-size:32px;font-weight:800;color:var(--text);letter-spacing:-.5px;line-height:1.15}
+.brand-mark{width:94px;height:auto;flex:0 0 auto}
+.edition{margin:6px 0 0;font-size:15.5px;color:var(--text);font-weight:600;letter-spacing:-.1px}
+.subtitle{color:var(--body);font-size:15px;margin:10px 0 28px;line-height:1.7}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 36px}
+.chip{background:var(--panel);border:1px solid var(--border);border-radius:6px;padding:5px 12px;font-size:12px;color:var(--body);display:inline-flex;align-items:center;gap:6px}
+.chip .up{color:var(--up);font-weight:700}
+.chip .down{color:var(--down);font-weight:700}
+.chip .flat{color:var(--flat);font-weight:700}
+.section{margin:0 0 8px}
+.section h2{font-size:22px;font-weight:700;color:var(--text);padding:0 0 0 18px;margin:0 0 20px;line-height:1.3}
+.section p,.main p{color:var(--body);margin:0 0 18px;font-size:15px;position:relative;padding-left:20px}
+.section p::before,.main p::before{content:"\25B8";position:absolute;left:0;top:0;color:var(--link);font-weight:700;opacity:.7}
+.svg-label::before,.kick::before,.digest-footer p::before{content:none}
+.box p::before{content:none}
+.box p{padding-left:0;margin:0 0 12px}
+.kick{display:block;color:var(--muted);font-size:13px;margin:-14px 0 20px;padding-left:18px;line-height:1.6}
+.numline{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 26px}
+.numcard{flex:1 1 200px;background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:14px 16px}
+.numcard .nl{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin:0 0 6px}
+.numcard .nv{font-size:22px;font-weight:800}
+.numcard .ns{font-size:11.5px;color:var(--body);margin:4px 0 0}
+.hl{padding:0 4px;border-radius:3px;font-weight:700;background:rgba(88,166,255,.15)}
+.section strong{color:var(--text)}
+.tkr{color:var(--link);font-weight:700}
+.box{background:var(--panel);border-radius:8px;padding:18px 22px;margin:0 0 20px;border:1px solid var(--border)}
+.box .bt{display:block;font-size:10px;text-transform:uppercase;letter-spacing:1px;margin:0 0 8px;font-weight:700}
+.box.warn{border-left:3px solid var(--down)}
+.box.warn .bt{color:var(--down)}
+.box.good{border-left:3px solid var(--up)}
+.box.good .bt{color:var(--up)}
+.box.edge{border-left:3px solid #a371f7;background:linear-gradient(135deg,var(--panel) 0%,rgba(163,113,247,.06) 100%)}
+.box.edge .bt{color:#a371f7}
+.box.energy{border-left:3px solid var(--up);background:linear-gradient(135deg,var(--panel) 0%,rgba(63,185,80,.06) 100%)}
+.box.energy .bt{color:var(--up)}
+.sdiv{border:none;border-top:2px solid var(--border);margin:48px 0 40px;opacity:.6}
+table.stk{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 20px}
+table.stk th{background:var(--thbg);color:var(--text);font-weight:700;text-align:left;padding:10px 12px;border-bottom:2px solid var(--border);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+table.stk td{padding:9px 12px;border-bottom:1px solid var(--border2);color:var(--body);vertical-align:top}
+table.stk tr:hover{background:var(--panel2)}
+table.stk .grp{background:var(--panel);font-weight:700;color:var(--text);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+.up-badge{display:inline-block;background:rgba(63,185,80,.12);color:var(--up);font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:4px}
+.down-badge{display:inline-block;background:rgba(248,81,73,.12);color:var(--down);font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:4px}
+.flat-badge{display:inline-block;background:rgba(210,153,34,.12);color:var(--flat);font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:4px}
+.svg-gallery{margin:40px 0;display:flex;flex-direction:column;gap:32px}
+.svg-card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:20px;overflow-x:auto}
+.svg-label{font-size:14px;font-weight:600;color:var(--text);margin:0 0 12px}
+.digest-footer{margin:60px 0 0;padding:30px 0 0;border-top:1px solid var(--border);color:var(--muted);font-size:13px;line-height:1.7}
+.digest-footer p{margin:0 0 14px}
+.digest-footer b{color:var(--text)}
+.foot-brand{display:flex;align-items:center;gap:13px;margin:0 0 16px;padding:0 0 14px;border-bottom:1px solid var(--border2)}
+.foot-brand img{width:52px;height:auto}
+@media(max-width:960px){.sidebar{display:none}.main{margin-left:0;padding:24px 18px 60px}}
+@media(max-width:640px){.masthead{gap:14px}.brand-mark{width:66px}.masthead h1{font-size:24px}table.stk{font-size:11px}}
+</style>
+</head>
+<body>
+<button id="themeBtn" onclick="tglTheme()" aria-label="Toggle light/dark" style="position:fixed;top:14px;right:16px;z-index:200;background:var(--panel);border:1px solid var(--border);color:var(--text);border-radius:8px;padding:7px 12px;font-size:12.5px;cursor:pointer">🌗 Light / Dark</button>
+
+<div class="sidebar">
+<div class="sb-brand">
+<img src="data:image/png;base64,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" alt="Normal Guy">
+<div><div class="sb-title">Normal Guy</div><div class="sb-sub">Intelligence Digest</div></div>
+</div>
+<h3>Contents</h3>
+<ol>
+<li><a href="#s1"><span class="toc-num">01</span><span>The AI build stopped being free, and the bill is arriving in fuel and bonds</span></a></li>
+<li><a href="#s2"><span class="toc-num">02</span><span>The revenue is real, which is exactly what makes the borrowing strange</span></a></li>
+<li><a href="#s3"><span class="toc-num">03</span><span>One site in Ohio now carries a bigger number than most national budgets</span></a></li>
+<li><a href="#s4"><span class="toc-num">04</span><span>India quietly crossed a line on power it had walked towards for a decade</span></a></li>
+<li><a href="#s5"><span class="toc-num">05</span><span>A scheme given 40,000 crore has had 69,548 committed to it</span></a></li>
+<li><a href="#s6"><span class="toc-num">06</span><span>India still buys the machines that make the things it wants to stop importing</span></a></li>
+<li><a href="#s7"><span class="toc-num">07</span><span>The small companies earned four times what the large ones did</span></a></li>
+<li><a href="#s8"><span class="toc-num">08</span><span>Oil above ninety dollars splits India into two different countries</span></a></li>
+<li><a href="#s9"><span class="toc-num">09</span><span>China stopped borrowing and kept building chips anyway</span></a></li>
+<li><a href="#s10"><span class="toc-num">10</span><span>The famous names are being taken apart while nobody watches</span></a></li>
+<li><a href="#viz"><span class="toc-num">11</span><span>Visual Intelligence</span></a></li>
+<li><a href="#stk"><span class="toc-num">12</span><span>Stock &amp; Sector Table</span></a></li>
+
+</ol>
+</div>
+
+<div class="main">
+
+<div class="masthead">
+<img class="brand-mark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAG4AAABvCAMAAAA62QVsAAAAYFBMVEX+/v7iFxQAAADxZ2ftJiXcJSPeLi76mBHtoaHxYhO8Li/gU1L5oSezaGjwXCzvYB/xnWrlTzp/f3/4ny5/AADim5flNFT+zi3va5b/5WXkW0v1qlDfPEH4pTatra35ymKDd1zrAAAAIHRSTlMC8QAQCJ1g2g/jA1OjAxWkE1QCYAJII6QNHIpkTzADceioH9IAAAoVSURBVHja7Vprd+MoDAUEBL+dJn23M///X66uhJ+t3aTb5uyH5cykduxwkbgSksCY/3yjJjVeGl/QbwDQ0Ct5f3aLdvaefg7zjnzpuVeWhRgMAInoLUrjYSTBxMOfEMsLAF/hD/G/GOyqhfhGP4IIYYzPACGSazNWGNoEKRr4V2glhFnIoahkppnjaR3k5eGwiHffRfPOxDxySokquVGktlRmUqmgGTJUDFh+T5GlI8GaRAFeIE9zIvJNK1w1lSDy69/hKU8beo/CgQYM9E2wKfA3fotRqvn4jTmks+HBhuQmUbwLtnesTr9h++CVKsBdSVLyQONx0nwqo60A5yY20JNOIU1Ezjpprpo3oK0GSf4J3IxZuufnbPRq5pPlUFABL3ck0Jv98AtCT8GIg2nxRykZmLlmHBkAIeAVeMKS+ft3qq1WLU2p2vfZTmzmx+RVRUCm1GUmSECbEZDUZTIajQ7mWB8ONV88ANt4ljpNmienM38RYRpPczQBU4lidl9ALA4Ha+v69G4chD7aMKNVKnXEJV3iunisoybYMan9hocABrjnmgU7FAxoD2j1O0vhXbUwSLXa4MrLJm7UTJNdC7RYHJ07HbTVHd/XRcFCHl7h1XiMxq/M5nOXsLLvuSp7VSzasSiCyWj13/qxGFhSHIpXXvQ8v0fmWjxV5aCE1oCiLc/OqTi82A5QtflrHh8fa5buyP4yWJaxqE9PNnj/QU1+X5+iPBq0wj6MB8hg7/WhMAb8ODEWZo4NvnisX5lCXXHsoFMe5dI7i/WmXbo0bu6EYRLM6hOTowCcPbzWokalZ2dY0MicEQkxxQvvzL5J6LmN9sAMm4RTuHcwkQXq+cd/cR1kMhPjvRgwFECvsMK181JVuW3xvFlML96PwvtOujXmoAxpna8yU7rOgravrOr6beW8SG1qmyd+ZgSZOCMF7WPN18dgGSlhXuQfOxDneDwvPJ53Xg/9TBphi/GX0VK8JMyuE7OuDo85YKn+sqcWmY7R8pL0RDW7GFsXHbwXzbyZ2dMmYULmT0nQjixUwbx/LHi5xkxZeEubYJLRJtb+CTN3YKs33MNsvC65sG175Fj5c1cEk09QJ+auNuoqD6rZSv0NoqVnSM9PuuIZ6jPjgF0yO3B+NRbcs4BCcugq+xD7YtXfK+6RukIH0hXvroXpNBNc3IS7Ay9nM4179vNiaJCp62dBZzx7B4wcY7Ku2Y8WPUY4SschyI50tDIT3Ecv8yJwbGwW5s2L9wv4zXpjjOT5/nTgy1NX8PIxMR+Ryw6cBJYz2gqcqw89bIExnx1LK2RiLXSu9UdosH42z+zieECpqFl3YVgYmHhVEp/bbK7iczMg13MgdDgZtgQxO+M0qnavFrME0yvyglQwk9oCok9oUamUNgxhDcfasOFUvJtseNpYAHZdnSPMbLAdnE79akXNcGJnyqqK+t3mGqtwfsnUY9EDVCKToogPNhxBwxMLBw4iEHyuhpzEzCJA1vq9qcRgLoZDjxI9swhHnp6uy9bQG+4vVLEaxQJHnG/GvoAkT7atfKXMu7MRBqqffmUhu6Jgl8yrngwihXkqxhxJs2BFrfJl22eSsLhZDSBKz9CmrH1Y9epT8vIEqQhxFIb1z69ibg4Hqwpvmw1tJjGExcNS/Qx/r3HlvbnHbHBTe5LcLmg0s8qzSFJss+2ixUM/OFqnJkjZBjwJ5jOERy7ZB+D78mMIqzrcWRFElmV8Q2cnfoTUW1rJETQmR7Qbd9IPl+G27E6YuDaTHPHPk3OBoJjzYxa23Ea73547dZrJNx8KAoY7j1X8WOFAUWA31Kr2VnMx2zyYhppZDpUzfjpy1kxHreAIUbbSDhVOffl2wO4Hl0rzrhiZM1Tvl9UpV/rNilhGk0ir3Y+hzbmEXqGpVW9NQs0toTLQpJ0CwwCGqUvueScnT0I+X0pkQHffqjuNaCZ8kQUJW0ISM457et/Gcgui0H5OmYs3eDFekDAtx7oEgyrjVyleKZmuEp3oz1VyubURBPflbDAnU8TaWJmc+iOR3Unr78zw4sID6yJxWVkR/mX03GN1z3zAdZ8AiR6DXZeB9mrBKNm8LAbLjS3PL3t3n/78/iW7t/JSYjdYjVmdny5UY53sA1qqhkACvvQKnkkyBH9cLVtKokGlN/d3Lw1PZqXbIEWlq2y2XFVq156ZhPnrwjQqVrTnS/cY6qiKYdnsGHRxf/1QpsKT0WtLAfQ7FdTVjoHTqr6uROLJ104b1bny+wV3LANlWVIuPZdlXhXakIMC8lOj5he2TLAYnZ1UIP1vbMh81tpyP8n/cRn9FzWMH25IJv0t4cK169O/2F5Lt4NTr2FuBIeoCbtLt5k7yhkzKlXf3866tPVOikW7ieKPCidpat6P+nVlao0yRUlPoit/HS+vcUG3Uprf1qbHIhc0h76BOiWexHJ9IzikQuQbLX6mm7gxJPLhol2XH/LQqAGkGy2wXhKXW613TU7LbjJxPHNHSTrpVhMntejmNmjMyrZy5c0CB1h6aW7YevN/+yV/tgjSvo4nkFcMF3Q9a8YctpeExT99/Qu3vLiipZSm0qDjmy/yf3IPnAyaBzlCEa5cUmbRbZkLn2HflQ7HblopUEXHuJzsCyhfmIYv8VcLAPzxNETS/EB2qTQiywGhzSETfsLtzx/+rz/4QzM4ZGsK5/W4Utlozq/Hw+S/I/0EmNY3mxGu1EET6djL6XDZdM5sDqcbBlLHN1RV3F9veu6W3ggngJx+l/AJML59k1qGwtE5Wa2KYz/KGt9DKVDJn0R9kvLI0wQn9XKFy0pBYSToFkjk0FI1kAc2VBwCnTPccOSA02pUQkmduGyLH6X6PaafehhGk1+8FHN5W3Z4dC7GrzK8bCtL3cyNcOjgPB1Ys3mHz7Y4seG8sws4klGjq1y8x73InI46cj0SgoAoOt2pQEcZrtTjQswXKYbEmXR6smcFJ11S/g+68I+k2Opzvx6yH72udZjEqEeK5tK5gZ4hw8UtODmpxR1it5979mVUOFPqUZc+z6yeGxi3Fsx87oTc3lcT3CSdWcA9yEZPyNLheM0gXWmWcOgI5OOXZsoklND4Quwmw5W+HODKlXQPgx6i/N4pBZZw7QhHynke0UAVM5xjc1pcdtpLUGZSHsNs7uS4R2ZmqGJQZs7h/AjX67YM5m6Ao9kpocyyINctvn+L9gOcexC4oYoX3RyOZnAhWwg+nyYnRna0myB9yRvtwJ7hPeM515Y4nC+8VBZDiD0IwLekL7BLoCi3/AlTxmFUfOiXgmfkSFzr8DN9w0gW7/lyVmUa1h31QWY44jn5uenwW3Z+jXODH53WrGGvSPwlTac6sS2h5rpaVUu9kDKeXuTtJ1l+7/TLEgEmSoCNwbI82yi808IfDrZpJygYwpdGmbtblOxorPneqKTFUwou3CrGH2bxVlE3+YELN2//AAZjVAVTegY+AAAAAElFTkSuQmCC" alt="Normal Guy">
+<div>
+<h1>Intelligence Digest</h1>
+<p class="edition">August 17-18, 2026</p>
+</div>
+</div>
+<p class="subtitle">The AI build stopped being free today. The cost is not showing up in the share prices of AI companies, it is showing up in the price of diesel, the price of government borrowing and the price of household electricity. India is spending hard into exactly that bill, and the day divides cleanly into what is already true and what has only been promised.</p>
+
+<div class="chip-row">
+<div class="chip">Brent crude <span class="up">above $90</span></div>
+<div class="chip">US long bond yield <span class="down">5.28%</span></div>
+<div class="chip">India unemployment, July <span class="up">5.1% from 5.5%</span></div>
+<div class="chip">Monthly SIP flows <span class="up">Rs 31,000 cr</span></div>
+<div class="chip">Anthropic run rate <span class="up">$65bn</span></div>
+<div class="chip">China net new loans, July <span class="down">-$50.4bn</span></div>
+<div class="chip">Chinese chip revenue, 2025 <span class="up">$245bn</span></div>
+<div class="chip">Bengaluru prime office rent <span class="up">+10.7%</span></div>
+<div class="chip">Sugar, domestic <span class="up">above Rs 5,000 a quintal</span></div>
+<div class="chip">India market breadth <span class="flat">34.4%</span></div>
+<div class="chip">MOFSL universe profit growth <span class="up">22%, ten quarter high</span></div>
+<div class="chip">CNC machine imports, FY25 <span class="down">$1.6bn</span></div>
+
+</div>
+
+<div class="numline">
+<div class="numcard"><div class="nl">US diesel crack spread</div><div class="nv" style="color:var(--down)">$102</div><div class="ns">A record. The refinery is the bottleneck, not the oil well</div></div>
+<div class="numcard"><div class="nl">US debt interest, 12 months</div><div class="nv" style="color:var(--down)">$1.4tn</div><div class="ns">Nearly triple 2020, and heading to $1.7tn by late 2028</div></div>
+<div class="numcard"><div class="nl">India clean power capacity</div><div class="nv" style="color:var(--up)">331.7 GW</div><div class="ns">Past fossil fuel capacity for the first time</div></div>
+<div class="numcard"><div class="nl">Electronics scheme, committed</div><div class="nv" style="color:var(--up)">Rs 69,548 cr</div><div class="ns">Against a scheme that was given Rs 40,000 cr to spend</div></div>
+</div>
+
+<a id="s1"></a><h2 style="border-left:4px solid #f85149">&#9670; 01. The AI build stopped being free, and the bill is arriving in fuel and bonds</h2>
+<span class="kick">Almost every number that moved today was a cost, and not one of them was the cost of a chip.</span>
+
+<p><strong>The price of building artificial intelligence has stopped being a line in a technology company's accounts and started being a price everybody pays.</strong> The clearest signal came from refining. The diesel crack spread, which is simply the gap between what a refinery pays for crude oil and what it can sell diesel for, hit a record. Diesel moves trucks, trains, ships and construction equipment, so when that gap widens the cost of moving anything physical goes up with it.</p>
+
+<p><strong>What makes this different from an ordinary oil shock is that crude did not cause it.</strong> The shortage is in refining capacity rather than in the ground, and refineries take years to build. Retail diesel in the United States rose 3.7% in a single week to $5.45 a gallon. A price set by a bottleneck behaves nothing like a price set by demand, because it does not fall when buyers step back.</p>
+
+<p><strong>The second signal came from the bond market and it is the one that matters more.</strong> The US thirty year yield touched <span class="hl">5.28%</span> and the ten year reached its highest level in more than a year. A yield is just the cost of borrowing money for a long time. It rose on a day with no central bank meeting and no inflation surprise, which means it rose because there is more government and corporate paper being sold than there are willing buyers.</p>
+
+<p><strong>The scale of that borrowing is now visible in the issuance figures.</strong> August set a third consecutive monthly record for US investment grade bond sales, and the money is going into data centres. One estimate puts the liabilities tied to the AI build that sit outside company balance sheets at roughly three trillion dollars. Off balance sheet means the debt is real but parked in a separate vehicle, so it does not appear when you look at the borrower's own accounts.</p>
+
+<p><strong>The compounding is the part few people have priced.</strong> One research desk projects US interest payments reaching $1.7tn a year by late 2028 unless five year yields fall below 3.25%. Interest on the national debt already runs at a record annual figure close to triple what it cost in 2020, and equal to 3.3% of the entire American economy.</p>
+
+<p><strong>Long dated corporate bonds are telling the same story in a quieter way.</strong> A Google bond maturing in 2126 trades near 89, and one analysis puts fair value closer to 140 if thirty year yields were to fall back to 4%. An Apple bond maturing in 2060 shows the same shape. These are the highest quality borrowers in the world, and their long paper has been repriced simply because time itself got more expensive.</p>
+
+<p><strong>Households feel the same thing through the electricity meter.</strong> One American homeowner published a full bill breakdown showing a power cost that has tripled in five years for the same house, the same thermostat setting and no data centre nearby. That last detail is the important one, because it means the price is moving through the grid as a whole rather than only where the servers sit. One US state governor argued in public that data centres bring almost no local employment once built.</p>
+
+<p><strong>The strain is showing up inside the insurance system too, which is where long dated savings actually sit.</strong> Unrealised losses at Japanese life insurers have reached roughly two hundred billion dollars as domestic bond yields climb. Unrealised means the loss only becomes real if they sell, but it constrains what they can buy next, and Japanese institutions have been among the largest buyers of foreign long dated debt for two decades.</p>
+
+<p><strong>Commodities are moving in the same direction and for related reasons.</strong> Copper futures in London are near record levels on a deepening squeeze, agricultural prices are breaking out with a bank warning about food, and <span class="tkr">Glencore</span> earned more in the first half of this year than in all of last year. Gold has continued a two week advance while a widely watched trading desk described the squeeze as entering a second phase driven by macro rather than positioning.</p>
+
+<p><strong>One trading loss captured how disorderly the month has been underneath the calm.</strong> <span class="tkr">Jane Street</span> lost $15bn in July, its first down month in a decade. A firm of that size losing money in a month when the index barely moved tells you the trouble is in the relationships between prices rather than in the direction of any one of them.</p>
+
+<p><strong>The market has noticed even where the index has not.</strong> Credit default swaps on the big cloud companies, which are simply the price of insuring their debt, are widening while headline volatility stays asleep. Peter Thiel sold out of Nvidia and now holds seventy two percent of his public portfolio in energy and utilities, and separately put $76mn into an Argentine shale exporter. Everything below is a version of this one story, which is why India spending heavily into a global cost squeeze is the day's real question.</p>
+
+<hr class="sdiv">
+
+<a id="s2"></a><h2 style="border-left:4px solid #58a6ff">&#9670; 02. The revenue is real, which is exactly what makes the borrowing strange</h2>
+<span class="kick">If the money is genuinely arriving this fast, the elaborate financing structures should not be needed.</span>
+
+<p><strong>The comfortable story about AI is that it is a bubble with no revenue underneath it, and today that story stopped being available.</strong> Anthropic told investors its annualised revenue run rate reached <span class="hl">$65bn</span> at the end of July, against about nine billion at the end of 2025. Quarterly revenue came in at $11.5bn against $787mn in the same quarter a year earlier, which is roughly fourteen times.</p>
+
+<p><strong>Annualised run rate deserves a caveat, and it is a real one.</strong> The figure takes the most recent month and multiplies it out, so any business growing this fast looks larger by that measure than by what it has actually banked over a year. Even allowing generously for that, the growth is extraordinary and puts the company ahead of the reported pace at OpenAI.</p>
+
+<p><strong>The composition of that revenue is the more interesting detail.</strong> More than forty percent now arrives through other companies' platforms rather than direct sales. That means a large share comes without the cost of hiring a sales force, and also without the pricing control that comes from owning the customer relationship. A business that grows through somebody else's distribution grows faster and keeps less of each rupee.</p>
+
+<p><strong>Set that against how the same industry funds itself and the two halves do not fit together.</strong> A fund replacing private credit money was rushed out at scale, and a life insurer was ordered to cut affiliated investments sharply in what looks like the beginning of a crackdown on the pipeline running from insurance money into private credit. Companies with genuinely explosive cash generation do not usually need structures this complicated.</p>
+
+<p><strong>A competitive squeeze is arriving from underneath at the same time.</strong> A Chinese open model was shown beating a leading closed model on an agent benchmark at roughly a eleventh of the cost, using repeated self checking rather than raw scale. Open models that can verify their own work cheaply change the shape of the market, because the expensive part of a frontier model stops being the only way to get a reliable answer.</p>
+
+<p><strong>Pricing moved on the same day in response.</strong> OpenAI cut the price of one model by half on two developer platforms. Those platforms are small in token volume but large in visibility, because they are where most analysts go to estimate who is winning. A price cut aimed at the scoreboard rather than at customers is a different signal from a price cut aimed at demand.</p>
+
+<p><strong>Politics arrived as the third pressure.</strong> France said its government intends to hire domestic AI companies and specifically named OpenAI as excluded. Sovereign preference is not yet large in revenue terms, but it removes the assumption that the best model automatically wins the biggest public contracts, and other governments watch France closely on exactly this question.</p>
+
+<p><strong>Taken together the picture is coherent and uncomfortable.</strong> The revenues are real, the costs are being pushed outward onto energy and interest rates as Section 1 describes, and the pricing power is being tested from three directions at once. That combination is what makes Section 3, where a single site now carries a number larger than most national budgets, worth reading carefully rather than skimming.</p>
+
+<hr class="sdiv">
+
+<a id="s3"></a><h2 style="border-left:4px solid #f0883e">&#9670; 03. One site in Ohio now carries a bigger number than most national budgets</h2>
+<span class="kick">The details published today turn an abstract capex story into a single address with a single customer.</span>
+
+<p><strong>A press release about one campus in Ohio contained the largest number of the day.</strong> <span class="tkr">Nvidia</span> is investing <span class="hl">$1.5bn</span> into <span class="tkr">SB Energy</span> to guarantee a technology campus that will exclusively host its own AI computers, with <span class="tkr">OpenAI</span> as the customer. The initial deployment is 4.25 gigawatts, described as representing a mid range hundreds of billions of dollars of equipment.</p>
+
+<p><strong>The full commitment behind it is the figure worth holding on to.</strong> The existing and planned commitments across sites run to roughly twelve gigawatts, expandable to sixteen, which the same release put at about <span class="hl">$600bn</span> of computing spread across the rest of the decade. For scale, that is one customer committing more to a single supplier than the annual government spending of most countries.</p>
+
+<p><strong>Nvidia's own contribution to the site was smaller than earlier discussion suggested.</strong> It confirmed backing of $105bn for the SoftBank data centre in Ohio after a considerably larger figure had circulated. Whether that is discipline or difficulty is the question, and the market appears to be reading it as the second, given how credit insurance on the big cloud borrowers has moved.</p>
+
+<p><strong>The total addressable market numbers behind all this are enormous and worth treating carefully.</strong> One bank puts data centre systems at $2.2tn by 2030, with AI systems at $1.8tn of it, AI servers at $1.4tn and accelerators at $1.1tn. High bandwidth memory alone is put at $277bn. These are forecasts of a market, not orders in hand, and they belong firmly in the promised column of today's evidence.</p>
+
+<p><strong>Gigawatts are the honest unit here rather than dollars.</strong> A gigawatt is roughly the output of a large nuclear reactor, so twelve to sixteen gigawatts for one company is a national scale power request. That is why Section 1's electricity and interest rate story and this section are not two stories, and why an investor selling the chipmaker to buy utilities is behaving rationally rather than eccentrically.</p>
+
+<p><strong>The competitive assumption underneath is also being tested.</strong> Chinese labs are building systems that perform close to the leaders without access to the best hardware, which is the outcome export controls were designed to prevent. If capability stops scaling neatly with the number of accelerators bought, the case for a commitment on that scale weakens considerably.</p>
+
+<p><strong>There is a diplomatic clock running on all of it.</strong> Xi Jinping is expected in Washington on 24 September, skipping the United Nations meeting to be there, and an artificial intelligence summit is scheduled for the same day. One faction wants a negotiated slowdown at the frontier, which is arithmetic that does not work unless China agrees, and the two people with the loudest voices against slowing are the ones building fastest.</p>
+
+<p><strong>For an Indian reader the relevance is indirect but sharp.</strong> Every gigawatt committed in Ohio is a gigawatt of turbines, transformers, switchgear, cabling and cooling that somebody has to make, and Section 4 is about a country that has just built more clean generating capacity than fossil for the first time while its component industry is still importing its own tools.</p>
+
+<hr class="sdiv">
+
+<a id="s4"></a><h2 style="border-left:4px solid #3fb950">&#9670; 04. India quietly crossed a line on power it had walked towards for a decade</h2>
+<span class="kick">Clean capacity passed fossil fuel capacity, and it was one of the least discussed things that happened.</span>
+
+<p><strong>India now has more clean electricity capacity installed than fossil fuel capacity, for the first time.</strong> Clean stands at <span class="hl">331.7 GW</span> against 302 GW of fossil, with solar alone at 211 GW against a larger coal figure. Capacity is not the same as electricity delivered, because a solar panel works in daylight while a coal plant runs whenever you ask it to, so coal still supplies far more of what India actually consumes.</p>
+
+<p><strong>Capacity is nonetheless the honest leading indicator, because it is what gets built first.</strong> It shows where the last decade of money went, and it sets the ceiling on what the grid can eventually deliver once the wires and the storage catch up. A country does not build solar on that scale by accident or by subsidy alone.</p>
+
+<p><strong>The regulator moved on the same day in a way that matters more than the milestone.</strong> The Central Electricity Regulatory Commission gave eligible renewable projects up to twelve extra months to connect to the grid, in exchange for compensation charges that rise the longer a project takes. Building a solar farm is quick, building the transmission to carry its power away is slow, and this rule admits that mismatch rather than cancelling projects over it.</p>
+
+<p><strong>That admission is a warning as much as a concession.</strong> Generating capacity that cannot reach a customer is a stranded asset, and a country adding generation faster than it adds wires ends up paying for the same electricity twice. It is the same shape as the American grid problem in Section 1, arriving earlier in the cycle and with far less debt sitting behind it.</p>
+
+<p><strong>Power scarcity is now a global political input rather than an industrial detail.</strong> German gas storage was flagged as alarmingly below its seasonal norm, American household bills have tripled in five years, and one argument gaining ground is that the renewables rush has been ended by geopolitical reality rather than by economics. India crossing its own threshold in the same week is a genuine contrast.</p>
+
+<p><strong>The states are competing on this rather than waiting for the centre.</strong> Odisha is chasing at least three more chip packaging and assembly companies for a semiconductor cluster, targeting projects in the Rs 100 crore to Rs 500 crore range, and has a much larger cluster investment behind it. Karnataka has earmarked 1,736 acres near Tumakuru for a manufacturing node aimed at Rs 7,000 crore of investment and more than 88,000 jobs.</p>
+
+<p><strong>Logistics is being pulled along in the same direction.</strong> A Rs 10,000 crore inland waterways plan for cargo was reported, which is the least glamorous kind of infrastructure and often the most useful, because moving heavy goods by water is far cheaper per tonne than by road at exactly the moment diesel is setting records.</p>
+
+<p><strong>The services economy is absorbing the same investment in a quieter way.</strong> Bengaluru led Indian prime office rental growth at 10.7% over a year, ahead of Delhi and the National Capital Region at 7.6% and Mumbai at 4%, and among the strongest in the Asia Pacific region. Global capability centres, which are the offshore offices multinationals run for their own work, occupy about 49% of the space at one listed workspace operator.</p>
+
+<p><strong>The employment data underneath finally moved in the right direction.</strong> India's unemployment rate fell to 5.1% in July from 5.5% in June, with labour force participation rising to 55.4%. One job index rebounded sharply on a 33% jump in hiring for artificial intelligence and machine learning roles, and early data suggests the technology is adding positions rather than removing them at this stage.</p>
+
+<p><strong>The counter argument to all of that was published on the same day.</strong> A long piece laid out India's graduate employment crisis, which is the uncomfortable other half of a headline unemployment rate falling. Low headline unemployment coexisting with graduates unable to find suitable work is a description of an economy creating the wrong kind of jobs rather than too few.</p>
+
+<p><strong>The connection back to Section 1 is direct.</strong> India is adding the one input the world has discovered it is short of, at a moment when the cost of borrowing to add it is rising everywhere. That timing is either very good or very expensive, and Section 5 is where you can see which way the money is currently betting.</p>
+
+<hr class="sdiv">
+
+<a id="s5"></a><h2 style="border-left:4px solid #a371f7">&#9670; 05. A scheme given 40,000 crore has had 69,548 committed to it</h2>
+<span class="kick">India's electronics parts push is now oversubscribed by its own applicants, which is a better signal than any target being met.</span>
+
+<p><strong>The government cleared thirty one more manufacturing proposals under its electronics components scheme, and the cumulative figure is the story rather than the tranche.</strong> Committed investment across 106 approved projects has reached <span class="hl">Rs 69,548 crore</span> against a scheme originally sized at Rs 40,000 crore. When companies commit more of their own money than a subsidy was designed to support, the subsidy has stopped being the reason they are building.</p>
+
+<p><strong>The single most encouraging detail is buried in the coverage.</strong> Thirty eight of the 106 approved projects are already in commercial production. That converts a large share of this from announcement into output, which is exactly the distinction that separates most Indian industrial policy headlines from most Indian industrial policy results.</p>
+
+<p><strong>What is being built matters more than the total.</strong> The latest tranche covers printed circuit boards, displays, magnets and laminates, with <span class="tkr">Wipro Electronic Materials</span> at Rs 1,033 crore for copper clad laminates and <span class="tkr">Jyoti CNC</span> at Rs 1,021 crore among the named commitments, alongside <span class="tkr">GX Group</span>, <span class="tkr">Centum Electronics</span>, <span class="tkr">Syrma SGS</span>, <span class="tkr">Micromax Informatics</span>, <span class="tkr">SkyQuad Electronics</span> and <span class="tkr">Epsilon C2GR</span>.</p>
+
+<p><strong>These are components rather than assembly, which is the whole point.</strong> India already screws phones and appliances together at scale and has never made much of what goes inside them. The scheme is expected to generate Rs 82,243 crore of production and 74,628 direct jobs, against a stated ambition of a $500bn domestic electronics industry.</p>
+
+<p><strong>The bare circuit board is the clearest illustration of the gap being attacked.</strong> Only about one in ten boards used in India is made in India, with the rest arriving from China. That market is worth roughly Rs 400bn today and is expected to reach Rs 790bn, which makes it one of the few large import substitution opportunities rather than a theme dressed up as one.</p>
+
+<p><strong>Copper clad laminate is the specific shortage the money is chasing.</strong> It is the base material a circuit board is built on, and the ministry noted fresh proposals scaling up laminate investment precisely because the category is short. <span class="tkr">Ratnaveer Precision</span> has a laminate plant due around October or November, which is a small company with a very well timed asset.</p>
+
+<p><strong>Defence procurement moved in the same direction on the same day.</strong> A sixth positive indigenisation list notified 405 items with roughly Rs 3,070 crore of business potential for the Coast Guard and defence public sector companies. A positive indigenisation list simply means those items may no longer be imported after a set date, which converts a preference into a deadline.</p>
+
+<p><strong>The honest read is that this is a real build on a long fuse.</strong> Almost everything in this section is a commitment rather than a shipment, which places it in the promised column, while the thirty eight projects already producing are the part that has crossed over. Section 6 is about the awkward gap in the middle.</p>
+
+<hr class="sdiv">
+
+<a id="s6"></a><h2 style="border-left:4px solid #d29922">&#9670; 06. India still buys the machines that make the things it wants to stop importing</h2>
+<span class="kick">Import substitution is running one level behind itself, and the tooling bill is rising as fast as the ambition.</span>
+
+<p><strong>India's imports of computer controlled cutting machines reached $1.6bn in the last financial year, rising for a third straight year at a seventeen percent annual rate.</strong> A CNC machine is the programmable tool that cuts metal to a precise shape, and it is what sits on the floor of every factory the electronics and defence schemes are trying to create. A country that must import its tools is one full step further from self sufficiency than the approval numbers suggest.</p>
+
+<p><strong>The demand behind those imports tells you the build is genuine.</strong> Carmakers account for more than forty percent of orders, with aerospace, defence indigenisation and electronics making up much of the rest. These are not speculative purchases. A CNC machine is bought when a firm order needs filling, which makes the import number one of the more reliable signals of real work in Indian manufacturing.</p>
+
+<p><strong>Some of the tooling names are also scheme beneficiaries, which cuts both ways.</strong> <span class="tkr">Jyoti CNC</span> appears in the electronics approvals while the country as a whole is importing more machines each year. That is either a company positioned precisely right or a market where domestic supply is still too small to matter, and today's evidence does not settle which.</p>
+
+<p><strong>The aerospace supply chain saw a genuine first.</strong> <span class="tkr">TCR Engineering</span> became the first independent Indian company to have its laboratories accredited to the aerospace industry's materials testing standard, at sites in Navi Mumbai and Vadodara. Without that accreditation an Indian supplier cannot easily prove its metal meets the specification, which quietly blocks smaller firms from the supply chains of <span class="tkr">Boeing</span>, <span class="tkr">Airbus</span> and <span class="tkr">Safran</span>.</p>
+
+<p><strong>The prize behind that accreditation is already sizeable.</strong> Airbus alone sources well over a billion dollars a year from India across more than a hundred suppliers. A testing bottleneck is the least visible kind of constraint and often the most binding, because it stops good companies qualifying rather than stopping them producing.</p>
+
+<p><strong>The forging and castings chain was mapped in detail across several sources today.</strong> <span class="tkr">Bharat Forge</span>, <span class="tkr">Ramkrishna Forgings</span>, <span class="tkr">Happy Forgings</span> and <span class="tkr">PTC Industries</span> were compared directly, with seven demand drivers running from defence indigenisation at Rs 1.78 lakh crore of production through to export substitution, each paired with a quote from a recent earnings call.</p>
+
+<p><strong>Two smaller names in that chain gave concrete guidance.</strong> <span class="tkr">Uniparts India</span> guided to revenue growth modestly above last year with operating margin comfortably above twenty percent and first deliveries from Mexico in the third quarter. Work moving to India from western original equipment makers was cited across <span class="tkr">Menon Bearings</span>, <span class="tkr">NRB Bearings</span>, <span class="tkr">Sona Comstar</span> and <span class="tkr">Sansera</span>.</p>
+
+<p><strong>Put Sections 5 and 6 together and the shape is clear.</strong> India is committing serious money to make the components it currently imports, using machines it also currently imports, in a world where the cost of financing both is rising for the reasons in Section 1. That is not a contradiction, it is simply what the early part of an industrial build looks like, and Section 7 shows who is being paid for it today.</p>
+
+<hr class="sdiv">
+
+<a id="s7"></a><h2 style="border-left:4px solid #3fb950">&#9670; 07. The small companies earned four times what the large ones did</h2>
+<span class="kick">Profit growth has moved almost entirely out of the index and into the companies sitting below it.</span>
+
+<p><strong>The earnings quarter closed with a split so wide it is difficult to describe India as one market.</strong> Profit growth across the Nifty 500 came in at <span class="hl">9.1%</span> while small companies grew profit roughly four times faster. Both numbers are honest and they describe two different economies sharing one country.</p>
+
+<p><strong>A second measure said the same thing from a different angle.</strong> One brokerage universe excluding oil marketing companies posted profit growth of 22%, a ten quarter high, with an earnings upgrade to downgrade ratio of 1.5. When analysts are raising more forecasts than they cut, the surprises have been running in one direction for long enough to change behaviour.</p>
+
+<p><strong>Breadth tells you how widely that is being shared, and the answer is narrowly.</strong> One screen of Indian equities found 519 of 1,531 companies passing its participation test, which is market wide breadth of about 34.4% across 178 industries. Two thirds of the listed market is not participating in the move at all, which is worth remembering before treating any of this as a general recovery.</p>
+
+<p><strong>Individual results carried the same message with real numbers behind them.</strong> <span class="tkr">Indo-MIM</span> reported quarterly revenue of Rs 1,218.74 crore with operating margin at 33.36% against 29.33% a year earlier. A margin is simply what is left from every hundred rupees of sales after running costs, so a four point improvement means the company kept meaningfully more of each sale than it used to. The stock rose 7% on its first result since listing.</p>
+
+<p><strong>Packaging and oilfield services showed the same pattern of profit outrunning sales.</strong> <span class="tkr">Uflex</span> grew revenue 38% with normalised operating profit rising far faster to Rs 837 crore, and guided to strong growth ahead. <span class="tkr">Deep Industries</span> posted revenue up 40%, profit up 44.5% and an order book of Rs 3,047 crore, which is roughly eleven times a single quarter's revenue.</p>
+
+<p><strong>An order book that size changes how you should read a company.</strong> It means the next two to three years of work is already contracted, so the question stops being whether demand arrives and becomes whether the company can execute without its costs running away. That is a very different risk from the one most fast growing companies carry.</p>
+
+<p><strong>A caution arrived from the chemicals side on the same day and deserves equal weight.</strong> Part of this quarter's improvement across chemical companies came from higher selling prices and from consuming cheap inventory bought earlier, and neither of those repeats. That is the difference between a business getting structurally better and a business having a good quarter, and only one of them earns a higher multiple.</p>
+
+<p><strong>Pharmaceuticals showed both sides of that coin at once.</strong> <span class="tkr">Dishman Carbogen Amcis</span> saw revenue fall 4.3% with its contract development revenue down 12.6% and operating margin collapsing to 8.9% from 19.9%, even as its marketable molecules segment grew 48%. <span class="tkr">Panacea Biotec</span> has taken Rs 691.4 crore of polio vaccine orders since late 2024 and grown formulation exports from Rs 21 crore to Rs 230 crore over a decade.</p>
+
+<p><strong>The money is following the profit rather than the index.</strong> Monthly systematic investment flows reached Rs 31,000 crore, and the observation doing the rounds is that large cap indices have gone nowhere for two years while market value has shifted underneath into electrification, defence, engineering and wealth management. That is the same rotation the earnings split describes, seen from the buyer's side.</p>
+
+<p><strong>Government procurement has quietly become one of the largest forces in this market.</strong> India's public purchasing platform marked ten years with Rs 20 lakh crore of cumulative purchases across 25 lakh sellers and more than ten thousand categories, including a single Rs 20,400 crore order from one state power producer. The comparison drawn was with the American federal catalogue, which awards on best value rather than lowest price, weighing technical capability and past performance alongside cost.</p>
+
+<p><strong>That distinction matters more than it sounds.</strong> A system that buys the cheapest compliant option trains its suppliers to compete on price, and a system that weighs capability trains them to compete on quality. For a country trying to move from assembly into components, which of the two it uses to spend that money is an industrial policy decision made largely by accident.</p>
+
+<p><strong>The consumer side of the same economy is stratifying fast.</strong> Dollar millionaires in India stood at about 917,000 in 2024 and are projected to pass 1.2 million by 2027, with millionaire households up about 90% between 2021 and 2025, while roughly 110 million middle income households are expected to be added by 2030. Vehicle registrations have gone from about 4.4 million in 2003-04 to 30.8 million in 2025-26, close to seven times.</p>
+
+<p><strong>Two smaller markets showed the same premium shift in miniature.</strong> Lab grown diamonds are moving beyond the metros into smaller cities as the price gap against natural stones widens and gold gets more expensive, and <span class="tkr">BMW</span> grew certified pre-owned sales 54% in the first half against a luxury market up about 4%. The senior living market is projected to exceed Rs 1 trillion by 2030, roughly four times its current size.</p>
+
+<p><strong>The list of what has not worked is as instructive as the list of what has.</strong> Companies down between twenty and forty percent over a year include <span class="tkr">HDFC Bank</span>, <span class="tkr">TCS</span>, <span class="tkr">Wipro</span>, <span class="tkr">ITC</span>, <span class="tkr">Dabur</span>, <span class="tkr">Shree Cement</span>, <span class="tkr">Ambuja Cements</span>, <span class="tkr">IRCTC</span>, <span class="tkr">Swiggy</span> and <span class="tkr">Rail Vikas Nigam</span>. That is banks, software, consumer, cement and railways together, which is most of what a conventional Indian portfolio held two years ago.</p>
+
+<hr class="sdiv">
+
+<a id="s8"></a><h2 style="border-left:4px solid #f0883e">&#9670; 08. Oil above ninety dollars splits India into two different countries</h2>
+<span class="kick">The same barrel that rescues one set of Indian companies is quietly breaking another set.</span>
+
+<p><strong>Brent crude held above ninety dollars for a third day, and inside India that single price does opposite things simultaneously.</strong> Oil producers and oilfield service companies collect more for identical output. Airlines, paint makers, tyre companies and anyone shipping physical goods pay more for identical activity. There is no national answer to whether expensive oil is good or bad, only a company by company one.</p>
+
+<p><strong>The airline side showed the damage first and most clearly.</strong> Domestic air traffic fell sharply year on year in August with international traffic also lower, at the same time as fuel became more expensive. Fewer passengers and a higher cost for every seat flown is the worst combination an airline can face, and it arrives with no easy way to pass the cost forward.</p>
+
+<p><strong>The reason the oil price is high is not demand, which makes it much harder to plan around.</strong> The Strait of Hormuz remains contested, a naval blockade is in place with no talks scheduled, and Iran has reportedly shifted to a fully offensive posture after negotiations stalled. A price driven by a chokepoint can collapse the moment the chokepoint clears, or refuse to fall for a year.</p>
+
+<p><strong>The military assessment made the situation harder rather than easier to read.</strong> The Pentagon reportedly concluded there is no military solution to a closure of the strait, and a proposal to declare Hormuz American territory was repeated publicly on the same day. Meanwhile Houthi attacks have shut operations at a Red Sea port and are pushing towards a second chokepoint at Bab al-Mandeb.</p>
+
+<p><strong>Indian steel pipe makers are being pulled into the same story from the opposite end.</strong> <span class="tkr">Welspun Corp</span>, whose stock is up 133% over a year, is building a 300,000 tonne seamless pipe plant in Abu Dhabi and carries an order book of Rs 24,750 crore. <span class="tkr">Jindal Saw</span>, <span class="tkr">Man Industries</span> and <span class="tkr">Ratnamani Metals</span> are winning the same kind of work.</p>
+
+<p><strong>The logic behind those orders is worth stating plainly.</strong> Countries in West Asia want pipelines that move oil and gas overland rather than through a strait somebody can close. Every month the strait stays contested strengthens the case for spending on pipe, which makes these companies a fairly direct way of holding the risk itself rather than a view on the oil price.</p>
+
+<p><strong><span class="tkr">L&amp;T</span> won the largest single Indian order of the day from the same region.</strong> Its offshore unit secured work above Rs 15,000 crore covering multiple offshore facilities, subsea infrastructure and substantial fabrication at Indian plants. It is the second very large West Asian order the company has taken in under two months, which starts to look like a position rather than a win.</p>
+
+<p><strong>Food is the third channel and the least discussed.</strong> Sugar crossed Rs 5,000 a quintal, up about ten percent in August, on lower release quotas and falling mill inventories. Agricultural economists warned of a shortfall in the main planting season harvest, with rice productivity expected to fall and pulse exports likely to rise.</p>
+
+<p><strong>The weather commentary underneath that was blunt.</strong> Conditions were described as not looking very good, with El Nino still affecting forecasts, June rainfall deficient by more than 35% and most of Maharashtra in the red zone. Expensive fuel, expensive food and a contested waterway are the same shock arriving through three separate doors.</p>
+
+<p><strong>Set against Section 1, the position for India is uncomfortable but not alarming.</strong> The country is importing costlier energy and costlier food while its long term borrowing costs rise with everyone else's, and it is simultaneously winning the construction work created by the same instability. That is a two sided exposure, and rarer than it sounds.</p>
+
+<hr class="sdiv">
+
+<a id="s9"></a><h2 style="border-left:4px solid #ff7b72">&#9670; 09. China stopped borrowing and kept building chips anyway</h2>
+<span class="kick">Bank lending fell for only the third time this century, and the semiconductor industry grew straight through it.</span>
+
+<p><strong>Chinese banks lent out less money than borrowers repaid during July, a net decline of $50.4bn.</strong> That has happened only three times this century. Net new lending is the broadest available measure of whether an economy is expanding on credit, and a negative number means households and companies are paying down debt faster than they take it on, which is what people do when they expect harder times ahead.</p>
+
+<p><strong>The wider data pointed the same way.</strong> The economy showed weakness across the board in July with growth likely slipping further below the official target, prompting the premier to press officials for more supportive measures. Ten year government bond futures climbed to a record high, which is the bond market pricing in exactly that weakness.</p>
+
+<p><strong>The semiconductor industry moved in the opposite direction entirely.</strong> Chinese integrated circuit revenue rose to a record <span class="hl">$245bn</span> in 2025, roughly double where it sat in 2020 and up 22% in a single year. One memory maker has become the world's third largest supplier of flash storage with about fourteen percent of that market, which is precisely the outcome export controls were designed to prevent.</p>
+
+<p><strong>Chinese systems are advancing on the same track.</strong> Chinese labs are building systems that perform close to the leaders without access to the best hardware, and one open model beat a leading closed model on an agent benchmark at roughly a eleventh of the cost. Capability that does not scale neatly with hardware spending is the single most awkward fact for the numbers in Section 3.</p>
+
+<p><strong>The explanation offered from inside China is worth taking seriously even if you disagree with it.</strong> Planners there describe the core structural problem not as weak demand but as a mismatch between what the country can currently produce and what it wants to be able to produce. Under that framing, soft consumption is a side effect of a deliberate reallocation towards industrial capability rather than a failure to stimulate.</p>
+
+<p><strong>The historical argument offered alongside it carries some force.</strong> China deliberately deflated its property sector in August 2020, in the middle of a pandemic and a trade war, which is not the behaviour of a system unwilling to take pain. Whether you find that reassuring or alarming depends entirely on how much you trust the planners, but it is not the same as denial.</p>
+
+<p><strong>One long running argument was also directly contradicted by the data.</strong> Removing net exports from Chinese output over the last quarter century changes the growth picture far less than commonly assumed, which undercuts the idea that the economy depends on foreign demand. Domestic urbanisation and cheap renewable energy are described as making living space and power abundant rather than scarce.</p>
+
+<p><strong>For India this is the competitive backdrop to Sections 5 and 6.</strong> The component gap India is trying to close is a gap with a country that is adding chip capacity while its own credit contracts. The competition is not waiting for better conditions, and nine in ten circuit boards used in India still arrive from exactly there.</p>
+
+<hr class="sdiv">
+
+<a id="s10"></a><h2 style="border-left:4px solid #8b949e">&#9670; 10. The famous names are being taken apart while nobody watches</h2>
+<span class="kick">Attention sat on chips and yields, and meanwhile several very well known businesses had a genuinely bad day.</span>
+
+<p><strong><span class="tkr">Nike</span> fell to its lowest share price since September 2014, down seventy eight percent from its 2021 peak with more than $200bn of market value gone.</strong> This is a company that still sells shoes to the same world it always did. What changed is that a brand premium built over decades stopped being enough to defend the price, and there is no single quarter you can point at as the cause.</p>
+
+<p><strong>The buy now pay later lender <span class="tkr">Klarna</span> guided quarterly revenue to between $940mn and $980mn against an estimate of $1.11bn.</strong> Its business depends on people choosing to spread small purchases over time, so a shortfall of that size is a fairly direct reading of the consumer underneath it, and it fits the American housing and retail numbers from the same day.</p>
+
+<p><strong>Those American consumer numbers were poor across the board.</strong> Housing starts came in at 1.239 million against an expectation of 1.345 million, pending home sales fell 2.3% when the market expected no change, and roughly half of a typical family's paycheck is now going to housing and childcare. Ground beef prices at records may finally be breaking demand.</p>
+
+<p><strong>India had its own version of the story in <span class="tkr">Navi</span>.</strong> The fintech's annual loss widened roughly fourfold to Rs 466 crore as it spent heavily to build payments volume before profit. That is a legitimate strategy and also an expensive one in a year when the cost of money is rising everywhere, and the company expects to reach profitability next year.</p>
+
+<p><strong><span class="tkr">Paytm</span> saw a different kind of pressure.</strong> A block trade of up to 4.98% of the company was proposed under an agreement with its Chinese backer, and demand for the block was reported as weak with the additional allotment option not exercised. A large seller meeting soft demand is its own signal, separate from anything the business is doing.</p>
+
+<p><strong>Even the winners are returning cash rather than investing it.</strong> <span class="tkr">Cisco</span> returned $12.7bn to shareholders across the year, which consumed 99% of its free cash flow, against free cash flow of $12.8bn and a peak of $19bn three years ago. A company giving back essentially everything it earns is telling you what it thinks of its own investment opportunities.</p>
+
+<p><strong>The counter examples are as instructive as the failures.</strong> <span class="tkr">Voltas</span> grew room air conditioner volumes 45% and took market share to 17.3% from 15.7%, while <span class="tkr">Apollo Hospitals</span> grew international patient revenue 24% on the back of medical tourism and better airport connectivity. Both sell something a customer cannot easily substitute away from.</p>
+
+<p><strong>Speculative positioning is meanwhile at an extreme.</strong> Exposure in US listed leveraged exchange traded funds reached $420bn, the highest since early July, having risen by more than $100bn in three weeks. Nearly seventy five percent of active fund managers failed to beat the index over the last year, which is the context in which that leverage is being reached for.</p>
+
+<p><strong>Meanwhile the useful applications keep shipping without much attention.</strong> <span class="tkr">Uber</span> is targeting a million drone deliveries a day with <span class="tkr">Zipline</span>, <span class="tkr">Razorpay</span> launched a payments model trained on four billion transactions with <span class="tkr">Nvidia</span> and AWS aimed at cutting failed payments, and Nasdaq will open overnight trading from nine in the evening to four in the morning starting in December.</p>
+
+<p><strong>None of those three will generate a headline number for years, and all three change something concrete.</strong> A payments model that reduces failures is worth more to an Indian merchant than any model benchmark, and overnight American trading matters to every Indian investor who currently cannot act on news that breaks after their own market closes.</p>
+
+<p><strong>Read alongside Section 7, the pattern across both countries is consistent.</strong> Businesses that own a physical bottleneck are keeping their pricing, and businesses that own a reputation are discovering that reputations are cheaper to lose than to build. That is precisely the test the AI companies in Section 2 now face from open models priced at a fraction of theirs.</p>
+
+<hr class="sdiv">
+
+<a id="viz"></a><h2 style="border-left:4px solid #58a6ff">&#9670; 11. Visual Intelligence</h2>
+<span class="kick">Two maps. The first sorts the whole day into what is already true and what is only promised. The second follows the true half down into India and stops at one company where both halves meet.</span>
+
+<p><strong>Almost everything that moved today belongs in one of two columns, and reading them side by side is the fastest way to judge whether a day was as good as it sounded.</strong> On one side sit things that have already happened and are already being paid for, like the fuel price, the interest rate and the household electricity bill. On the other sit things announced today that need years of building before anybody collects anything from them.</p>
+
+<p><strong>The imbalance is the point rather than an accident of how the map was drawn.</strong> The left column is made almost entirely of costs and the right almost entirely of capacity, which is what the early years of any large industrial build look like from the inside. The mistake most readers make is treating the two columns as if they carried the same weight, when only one of them is currently moving money.</p>
+
+<div class="svg-gallery">
+<div class="svg-card">
+<p class="svg-label">Map 1. Signal Map, fact vs promise</p>
+<svg viewBox="0 0 980 610" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto">
+<rect x="14" y="14" width="466" height="580" rx="10" fill="rgba(248,81,73,.05)" stroke="#f85149" stroke-width="1.4"/>
+<rect x="500" y="14" width="466" height="580" rx="10" fill="rgba(63,185,80,.05)" stroke="#3fb950" stroke-width="1.4"/>
+<text x="247" y="46" text-anchor="middle" font-size="17" font-weight="700" fill="#f85149">ALREADY TRUE, ALREADY BEING PAID</text>
+<text x="733" y="46" text-anchor="middle" font-size="17" font-weight="700" fill="#3fb950">ONLY PROMISED, YEARS AWAY</text>
+<text x="247" y="68" text-anchor="middle" font-size="12" fill="#8b949e">costs landing on the economy today</text>
+<text x="733" y="68" text-anchor="middle" font-size="12" fill="#8b949e">announcements that still need building</text>
+
+<rect x="34" y="88" width="426" height="50" rx="7" fill="#0d1117" stroke="#f85149" stroke-width="1"/>
+<text x="48" y="110" font-size="13.5" font-weight="700" fill="#e6edf3">Diesel crack spread at a record $102</text>
+<text x="48" y="129" font-size="12" fill="#8b949e">Every truck, ship and machine costs more to run, today</text>
+
+<rect x="34" y="146" width="426" height="50" rx="7" fill="#0d1117" stroke="#f85149" stroke-width="1"/>
+<text x="48" y="168" font-size="13.5" font-weight="700" fill="#e6edf3">US long bond yield 5.28%</text>
+<text x="48" y="187" font-size="12" fill="#8b949e">Borrowing repriced with no policy meeting at all</text>
+
+<rect x="34" y="204" width="426" height="50" rx="7" fill="#0d1117" stroke="#f85149" stroke-width="1"/>
+<text x="48" y="226" font-size="13.5" font-weight="700" fill="#e6edf3">US debt interest $1.4tn over twelve months</text>
+<text x="48" y="245" font-size="12" fill="#8b949e">Heading to $1.7tn by late 2028 on current yields</text>
+
+<rect x="34" y="262" width="426" height="50" rx="7" fill="#0d1117" stroke="#f85149" stroke-width="1"/>
+<text x="48" y="284" font-size="13.5" font-weight="700" fill="#e6edf3">Brent above $90 for a third day</text>
+<text x="48" y="303" font-size="12" fill="#8b949e">Indian air traffic already falling (Section 8)</text>
+
+<rect x="34" y="320" width="426" height="50" rx="7" fill="#0d1117" stroke="#f85149" stroke-width="1"/>
+<text x="48" y="342" font-size="13.5" font-weight="700" fill="#e6edf3">Household power bills tripled in five years</text>
+<text x="48" y="361" font-size="12" fill="#8b949e">Same house, same setting, no data centre nearby</text>
+
+<rect x="34" y="378" width="426" height="50" rx="7" fill="#0d1117" stroke="#f85149" stroke-width="1"/>
+<text x="48" y="400" font-size="13.5" font-weight="700" fill="#e6edf3">Small company profit growing four times faster</text>
+<text x="48" y="419" font-size="12" fill="#8b949e">Cash already collected, not guidance (Section 7)</text>
+
+<rect x="34" y="436" width="426" height="50" rx="7" fill="#0d1117" stroke="#f85149" stroke-width="1"/>
+<text x="48" y="458" font-size="13.5" font-weight="700" fill="#e6edf3">Japanese life insurer losses about $200bn</text>
+<text x="48" y="477" font-size="12" fill="#8b949e">Unrealised, but it constrains what they buy next</text>
+
+<rect x="34" y="494" width="426" height="50" rx="7" fill="#0d1117" stroke="#f85149" stroke-width="1"/>
+<text x="48" y="516" font-size="13.5" font-weight="700" fill="#e6edf3">Nike down 78% from its peak</text>
+<text x="48" y="535" font-size="12" fill="#8b949e">Value already gone, not a forecast (Section 10)</text>
+
+<text x="247" y="572" text-anchor="middle" font-size="12.5" font-style="italic" fill="#f85149">Eight items. Every one of them is a price somebody paid today.</text>
+
+<rect x="520" y="88" width="426" height="50" rx="7" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
+<text x="534" y="110" font-size="13.5" font-weight="700" fill="#e6edf3">OpenAI compute commitments to 2030</text>
+<text x="534" y="129" font-size="12" fill="#8b949e">About $600bn across 12 to 16 GW, none of it built</text>
+
+<rect x="520" y="146" width="426" height="50" rx="7" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
+<text x="534" y="168" font-size="13.5" font-weight="700" fill="#e6edf3">Data centre market put at $2.2tn by 2030</text>
+<text x="534" y="187" font-size="12" fill="#8b949e">A forecast of a market, not orders in hand</text>
+
+<rect x="520" y="204" width="426" height="50" rx="7" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
+<text x="534" y="226" font-size="13.5" font-weight="700" fill="#e6edf3">Electronics scheme, Rs 69,548 cr committed</text>
+<text x="534" y="245" font-size="12" fill="#8b949e">106 projects, though 38 are already producing</text>
+
+<rect x="520" y="262" width="426" height="50" rx="7" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
+<text x="534" y="284" font-size="13.5" font-weight="700" fill="#e6edf3">Clean capacity past fossil capacity</text>
+<text x="534" y="303" font-size="12" fill="#8b949e">Built, but the wires to carry it are still queued</text>
+
+<rect x="520" y="320" width="426" height="50" rx="7" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
+<text x="534" y="342" font-size="13.5" font-weight="700" fill="#e6edf3">Voltas and Atomberg compressor plant</text>
+<text x="534" y="361" font-size="12" fill="#8b949e">2.8 million units planned at Chennai, term sheet only</text>
+
+<rect x="520" y="378" width="426" height="50" rx="7" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
+<text x="534" y="400" font-size="13.5" font-weight="700" fill="#e6edf3">Tumakuru node, 1,736 acres</text>
+<text x="534" y="419" font-size="12" fill="#8b949e">Targets 88,000 jobs, ground not yet broken</text>
+
+<rect x="520" y="436" width="426" height="50" rx="7" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
+<text x="534" y="458" font-size="13.5" font-weight="700" fill="#e6edf3">PCB market Rs 400bn heading to Rs 790bn</text>
+<text x="534" y="477" font-size="12" fill="#8b949e">Nine in ten boards still arrive from China today</text>
+
+<rect x="520" y="494" width="426" height="50" rx="7" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
+<text x="534" y="516" font-size="13.5" font-weight="700" fill="#e6edf3">Senior living above Rs 1 trillion by 2030</text>
+<text x="534" y="535" font-size="12" fill="#8b949e">Roughly four times today, and a 2030 number</text>
+
+<text x="733" y="572" text-anchor="middle" font-size="12.5" font-style="italic" fill="#3fb950">Eight items. Not one of them pays anybody this year.</text>
+</svg>
+</div>
+
+<div class="svg-card">
+<p class="svg-label">Map 2. Causal Chain, how the true half reaches India</p>
+<svg viewBox="0 0 980 700" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto">
+<defs><marker id="mB1" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 z" fill="#58a6ff"/></marker></defs>
+
+<rect x="280" y="18" width="420" height="56" rx="9" fill="#0d1117" stroke="#f85149" stroke-width="1.6"/>
+<text x="490" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#f85149">1. The AI build needs power and borrowed money</text>
+<text x="490" y="62" text-anchor="middle" font-size="12" fill="#8b949e">Record bond issuance, three straight months</text>
+<line x1="490" y1="74" x2="490" y2="100" stroke="#58a6ff" stroke-width="1.6" marker-end="url(#mB1)"/>
+
+<rect x="280" y="106" width="420" height="56" rx="9" fill="#0d1117" stroke="#f0883e" stroke-width="1.6"/>
+<text x="490" y="130" text-anchor="middle" font-size="14.5" font-weight="700" fill="#f0883e">2. So energy and long term interest rates rise</text>
+<text x="490" y="150" text-anchor="middle" font-size="12" fill="#8b949e">Diesel at a record, long borrowing at multi year highs</text>
+<line x1="490" y1="162" x2="490" y2="188" stroke="#58a6ff" stroke-width="1.6" marker-end="url(#mB1)"/>
+
+<rect x="280" y="194" width="420" height="56" rx="9" fill="#0d1117" stroke="#d29922" stroke-width="1.6"/>
+<text x="490" y="218" text-anchor="middle" font-size="14.5" font-weight="700" fill="#d29922">3. Every country now competes for power and parts</text>
+<text x="490" y="238" text-anchor="middle" font-size="12" fill="#8b949e">German gas low, Chinese chip revenue at a record</text>
+<line x1="490" y1="250" x2="490" y2="276" stroke="#58a6ff" stroke-width="1.6" marker-end="url(#mB1)"/>
+
+<rect x="280" y="282" width="420" height="56" rx="9" fill="#0d1117" stroke="#a371f7" stroke-width="1.6"/>
+<text x="490" y="306" text-anchor="middle" font-size="14.5" font-weight="700" fill="#a371f7">4. India answers with capacity and components</text>
+<text x="490" y="326" text-anchor="middle" font-size="12" fill="#8b949e">Clean power past fossil, component money committed</text>
+<line x1="490" y1="338" x2="490" y2="364" stroke="#58a6ff" stroke-width="1.6" marker-end="url(#mB1)"/>
+
+<rect x="280" y="370" width="420" height="56" rx="9" fill="#0d1117" stroke="#58a6ff" stroke-width="1.6"/>
+<text x="490" y="394" text-anchor="middle" font-size="14.5" font-weight="700" fill="#58a6ff">5. But the tools to build it are still imported</text>
+<text x="490" y="414" text-anchor="middle" font-size="12" fill="#8b949e">CNC machine imports $1.6bn, rising three years running</text>
+<line x1="490" y1="426" x2="490" y2="452" stroke="#58a6ff" stroke-width="1.6" marker-end="url(#mB1)"/>
+
+<rect x="280" y="458" width="420" height="56" rx="9" fill="#0d1117" stroke="#3fb950" stroke-width="1.6"/>
+<text x="490" y="482" text-anchor="middle" font-size="14.5" font-weight="700" fill="#3fb950">6. So the cash lands in whoever is already running</text>
+<text x="490" y="502" text-anchor="middle" font-size="12" fill="#8b949e">Only about a third of listed India is participating</text>
+<line x1="490" y1="514" x2="490" y2="540" stroke="#58a6ff" stroke-width="1.6" marker-end="url(#mB1)"/>
+
+<rect x="180" y="546" width="620" height="132" rx="10" fill="rgba(88,166,255,.07)" stroke="#58a6ff" stroke-width="2"/>
+<text x="490" y="576" text-anchor="middle" font-size="16" font-weight="700" fill="#58a6ff">7. Where both columns meet in one company, Voltas</text>
+<text x="490" y="602" text-anchor="middle" font-size="12.5" fill="#e6edf3">ALREADY TRUE. Room air conditioner volumes up 45%, share 17.3% from 15.7%</text>
+<text x="490" y="622" text-anchor="middle" font-size="12.5" fill="#e6edf3">Revenue up 19% and profit up 52%, on a hotter and richer India</text>
+<text x="490" y="646" text-anchor="middle" font-size="12.5" fill="#8b949e">ONLY PROMISED. A compressor plant with a partner, 2.8 million units, term sheet signed today</text>
+<text x="490" y="666" text-anchor="middle" font-size="12.5" fill="#8b949e">The compressor is the imported part. That is Section 6 inside one company</text>
+</svg>
+</div>
+</div>
+
+<p><strong>Put the two maps together and the shape of the day states itself.</strong> The left column of the first map is what people are paying right now, the right column is what they have been told they will receive later, and the second map shows that the only reliable bridge between them is a company already producing something. That is why the earnings split in Section 7 matters more than any announcement in Section 5.</p>
+
+<p><strong>Voltas is the worked example because it contains the whole argument in one balance sheet.</strong> Its cooling business is collecting cash today from a hotter and richer India, which is the left column. The compressor plant it announced is a term sheet for a factory that does not exist, aimed at making the one component it currently imports, which is the right column and Section 6 at the same time. Watching which of those two the share price responds to over the next few quarters will tell you more about this market than any index level.</p>
+
+<div class="box edge"><span class="bt">THE EDGE</span>
+<p>The thing almost nobody connected today is that the fuel price and the bond yield have the same cause. Diesel hit a record on refining rather than on crude, at the same moment long dated borrowing costs rose with no policy change anywhere. Both are what happens when an enormous physical build competes for finite refining capacity and finite lending capacity at once. Treat the diesel crack spread as an AI indicator rather than an energy one and a great deal of today reads differently, including why an investor who sold the leading chipmaker now holds seventy two percent of his public portfolio in energy and utilities.</p>
+<p>The second overlooked link runs through insurance. A life insurer was ordered to cut affiliated investments by $6.5bn on the same day Japanese life insurers were reported carrying enormous unrealised bond losses. Life insurance money has been the quiet funder of private credit, and private credit has been the quiet funder of the special purpose vehicles behind the data centre build. Pressure at the insurance end of that chain reaches the construction end eventually, and it does so without ever appearing in a technology company's results.</p>
+<p>The third is the one that should worry anyone modelling the numbers in Section 3. A Chinese open model beat a leading closed model on an agent benchmark at roughly a eleventh of the cost by verifying its own answers repeatedly rather than by being larger. If reliability can be bought with cheap repetition instead of expensive scale, then a commitment on that scale to a single hardware supplier is a bet on one technical path staying dominant, not merely a bet on demand for intelligence.</p>
+</div>
+
+<div class="box"><span class="bt">SO WHAT FOR A NORMAL READER</span>
+<p><b>If you drive, fly or ship anything.</b> Your fuel and freight costs are rising for reasons that have nothing to do with your business, and the cause is a refining bottleneck rather than a shortage of oil in the ground. Bottleneck prices usually last longer than prices caused by a rush of demand, because the fix takes years of construction rather than a change of mind.</p>
+<p><b>If you have a home loan or any floating rate borrowing.</b> Long term interest rates rose across major economies today with no central bank meeting anywhere. This does not change your rate tomorrow, and it may never reach you directly, but it is the direction of travel and it is better understood now than met as a surprise later.</p>
+<p><b>If you follow Indian markets.</b> Profit growth this quarter sat almost entirely outside the large index, and only about a third of listed companies are participating in the move at all. That is useful context for any headline describing the market as flat, and a reminder that the index and the economy are currently describing two different things.</p>
+<p><b>If you work in technology or buy it.</b> An open model beat a leading closed model on a benchmark at roughly a eleventh of the cost, and a European government said it will buy domestic instead of the best known name. Price and politics are now part of the competitive picture alongside capability, which was not true a year ago.</p>
+<p><b>If you are simply trying to make sense of the noise.</b> Sort what you read into the two columns in Map 1. Anything already being paid for belongs on the left, anything announced belongs on the right, and most confusion comes from treating a number in the right column as though it were already in the left.</p>
+<p>None of this is a suggestion to buy, sell or hold anything. It is orientation on what moved today and why it moved.</p>
+</div>
+
+<hr class="sdiv">
+
+<a id="stk"></a><h2 style="border-left:4px solid #3fb950">&#9670; 12. Stock &amp; Sector Table</h2>
+<span class="kick">Every company named in a chart, a screenshot or a shared article today, with the number that was attached to it. This is where the figures live now that the writing above is deliberately number light.</span>
+
+<table class="stk">
+<tr><th style="width:21%">Company</th><th style="width:14%">Sector</th><th style="width:19%">The number today</th><th>What it was</th></tr>
+
+<tr><td class="grp" colspan="4">India, results reported in the window</td></tr>
+<tr><td><span class="tkr">Indo-MIM</span></td><td>Precision metals</td><td><span class="up-badge">Margin 33.36%</span></td><td>Revenue Rs 1,218.74 cr up 9.39%, operating profit Rs 406.52 cr up 24.42%, profit Rs 240.12 cr up 31.64%. Margin from 29.33%. Stock up 7% on its first result since listing</td></tr>
+<tr><td><span class="tkr">Uflex</span></td><td>Packaging</td><td><span class="up-badge">EBITDA +78%</span></td><td>Revenue up 38%, normalised operating profit Rs 837 cr at 15.5% margin. Guides to about 35% growth in FY27. Volumes 173,471 tonnes, packaging films leading</td></tr>
+<tr><td><span class="tkr">Deep Industries</span></td><td>Oilfield services</td><td><span class="up-badge">Margin 43.6%</span></td><td>Revenue Rs 278.9 cr up 40%, operating profit Rs 131.8 cr, profit Rs 89.1 cr up 44.5%. Order book Rs 3,047 cr, about eleven times quarterly revenue</td></tr>
+<tr><td><span class="tkr">Voltas</span></td><td>Cooling</td><td><span class="up-badge">Volumes +45%</span></td><td>Revenue Rs 4,670 cr up 19%, operating profit Rs 270 cr up 49%, profit Rs 210 cr up 52%. Room AC share 17.3% from 15.7%. Compressor JV term sheet signed</td></tr>
+<tr><td><span class="tkr">Dishman Carbogen Amcis</span></td><td>Pharma CDMO</td><td><span class="down-badge">Margin 8.9%</span></td><td>Revenue Rs 677.6 cr down 4.3%, contract development revenue down 12.6%, operating margin from 19.9%. Marketable molecules segment up 48%</td></tr>
+<tr><td><span class="tkr">Panacea Biotec</span></td><td>Vaccines</td><td><span class="up-badge">Rs 691.4 cr orders</span></td><td>Polio vaccine orders taken since late 2024. Formulation exports grown from Rs 21 cr to Rs 230 cr over a decade, with US collaborations including Natco and Apotex</td></tr>
+<tr><td><span class="tkr">Viyash Scientific</span></td><td>Pharma</td><td><span class="up-badge">30-40% guided</span></td><td>Innovator business growth guided for FY27. Animal health formulations grown Rs 1,002 cr to Rs 1,439 cr. FY26 mix 45% API and CDMO, 43% animal, 12% human</td></tr>
+<tr><td><span class="tkr">Uniparts India</span></td><td>Auto components</td><td><span class="up-badge">Margin above 20%</span></td><td>FY27 revenue growth guided modestly above FY26 with operating margin comfortably above twenty percent. First Mexico deliveries in the third quarter</td></tr>
+<tr><td><span class="tkr">Navi</span></td><td>Fintech</td><td><span class="down-badge">Loss Rs 466 cr</span></td><td>Annual loss widened roughly fourfold from Rs 126 cr on heavy UPI spending. Targets profitability next year after breaking even at operations level</td></tr>
+<tr><td><span class="tkr">IndiQube Spaces</span></td><td>Workspace</td><td><span class="up-badge">VAS 17% from 11%</span></td><td>Value added services share of revenue. About 49% of area taken by global capability centres. Mutual funds hold 9.3%. All leases capitalised, margin outlook maintained</td></tr>
+<tr><td><span class="tkr">Apollo Hospitals</span></td><td>Healthcare</td><td><span class="up-badge">+24%</span></td><td>International patient revenue growth on reviving medical tourism. Management expects new infrastructure and airport connectivity to scale a high margin segment</td></tr>
+<tr><td><span class="tkr">Sigma Advanced</span></td><td>Defence</td><td><span class="up-badge">Rs 1,900 cr</span></td><td>Expected FY27 order execution, with 85% to 90% of the order book from exports. In discussion with government for twelve months on one programme</td></tr>
+
+<tr><td class="grp" colspan="4">India, electronics scheme and semiconductors</td></tr>
+<tr><td><span class="tkr">Wipro Electronic Materials</span></td><td>Materials</td><td><span class="up-badge">Rs 1,033 cr</span></td><td>Copper clad laminate investment scaled up under the fifth tranche, in a category the ministry flagged as in shortage</td></tr>
+<tr><td><span class="tkr">Jyoti CNC</span></td><td>Machine tools</td><td><span class="up-badge">Rs 1,021 cr</span></td><td>Named in the fifth tranche approvals. Operates into a market where national CNC imports are still growing 17% a year</td></tr>
+<tr><td><span class="tkr">Centum Electronics</span></td><td>Electronics</td><td><span class="up-badge">ECMS tranche 5</span></td><td>Named beneficiary among the 31 approved projects</td></tr>
+<tr><td><span class="tkr">Syrma SGS</span></td><td>Electronics</td><td><span class="up-badge">ECMS tranche 5</span></td><td>Named beneficiary among the 31 approved projects</td></tr>
+<tr><td><span class="tkr">GX Group</span></td><td>Electronics</td><td><span class="up-badge">ECMS tranche 5</span></td><td>Named in the approvals list for component manufacturing</td></tr>
+<tr><td><span class="tkr">Micromax Informatics</span></td><td>Electronics</td><td><span class="up-badge">ECMS tranche 5</span></td><td>Named in the approvals list</td></tr>
+<tr><td><span class="tkr">SkyQuad Electronics</span></td><td>Appliances</td><td><span class="up-badge">ECMS tranche 5</span></td><td>Named in the approvals list</td></tr>
+<tr><td><span class="tkr">Epsilon C2GR</span></td><td>Materials</td><td><span class="up-badge">ECMS tranche 5</span></td><td>Named in the approvals list</td></tr>
+<tr><td><span class="tkr">Bhagwati Products</span></td><td>Electronics</td><td><span class="up-badge">ECMS tranche 5</span></td><td>Named among participants in the Rs 7,877 cr tranche</td></tr>
+<tr><td><span class="tkr">Ratnaveer Precision</span></td><td>Materials</td><td><span class="flat-badge">Oct-Nov plant</span></td><td>Copper clad laminate plant timing, read positively against the shortage the ministry identified</td></tr>
+<tr><td><span class="tkr">RIR Power Electronics</span></td><td>Semiconductors</td><td><span class="flat-badge">Odisha cluster</span></td><td>Named in the Rs 14,795 cr Odisha semiconductor cluster alongside SiCSem, with Linde and Air Liquide in talks</td></tr>
+<tr><td><span class="tkr">Netweb Technologies</span></td><td>Computing</td><td><span class="flat-badge">Rs 1,200 cr QIP</span></td><td>Share sale to institutions launched</td></tr>
+<tr><td><span class="tkr">Nelco</span></td><td>Communications</td><td><span class="flat-badge">Partnership</span></td><td>Strategic partnership signed with Elveo</td></tr>
+
+<tr><td class="grp" colspan="4">India, pipes, forging, aerospace and defence chain</td></tr>
+<tr><td><span class="tkr">Welspun Corp</span></td><td>Steel pipes</td><td><span class="up-badge">+133% in a year</span></td><td>New Abu Dhabi seamless pipe plant at 300,000 tonnes capacity, order book Rs 24,750 cr. Central name in the West Asia pipeline substitution story</td></tr>
+<tr><td><span class="tkr">Jindal Saw</span></td><td>Steel pipes</td><td><span class="up-badge">West Asia demand</span></td><td>Expanding manufacturing presence in the region on energy and water infrastructure work</td></tr>
+<tr><td><span class="tkr">Man Industries</span></td><td>Steel pipes</td><td><span class="up-badge">West Asia demand</span></td><td>Same pipeline substitution theme, tied to routes bypassing the strait</td></tr>
+<tr><td><span class="tkr">Ratnamani Metals</span></td><td>Steel pipes</td><td><span class="up-badge">West Asia demand</span></td><td>Setting up a subsidiary with a Saudi partner for steel tube and pipe products</td></tr>
+<tr><td><span class="tkr">L&amp;T</span></td><td>Engineering</td><td><span class="up-badge">Above Rs 15,000 cr</span></td><td>Offshore order from a West Asian client covering offshore facilities, subsea infrastructure and fabrication at Indian plants. Second mega regional order in under two months</td></tr>
+<tr><td><span class="tkr">Bharat Forge</span></td><td>Forging</td><td><span class="flat-badge">Value chain mapped</span></td><td>Compared directly against three peers across seven demand drivers, with defence production cited at Rs 1.78 lakh crore</td></tr>
+<tr><td><span class="tkr">Ramkrishna Forgings</span></td><td>Forging</td><td><span class="flat-badge">Value chain mapped</span></td><td>Same comparison, cited on work shifting to India from western manufacturers</td></tr>
+<tr><td><span class="tkr">Happy Forgings</span></td><td>Forging</td><td><span class="flat-badge">Value chain mapped</span></td><td>Same comparison, named on original equipment work relocating</td></tr>
+<tr><td><span class="tkr">PTC Industries</span></td><td>Aerospace castings</td><td><span class="flat-badge">Value chain mapped</span></td><td>Same comparison, with Aerolloy named alongside on titanium and superalloy work</td></tr>
+<tr><td><span class="tkr">Sansera Engineering</span></td><td>Auto components</td><td><span class="flat-badge">Management quoted</span></td><td>Cited in the forging and castings demand driver mapping</td></tr>
+<tr><td><span class="tkr">Sona Comstar</span></td><td>Auto components</td><td><span class="flat-badge">OEM shift</span></td><td>Named on original equipment work moving to India</td></tr>
+<tr><td><span class="tkr">Menon Bearings</span></td><td>Auto components</td><td><span class="flat-badge">OEM shift</span></td><td>Named on the same relocation theme</td></tr>
+<tr><td><span class="tkr">NRB Bearings</span></td><td>Auto components</td><td><span class="flat-badge">OEM shift</span></td><td>Named on the same relocation theme</td></tr>
+<tr><td><span class="tkr">TCR Engineering</span></td><td>Materials testing</td><td><span class="up-badge">Nadcap first</span></td><td>First independent Indian company with Nadcap accredited materials testing labs, at Navi Mumbai and Vadodara. Opens aerospace supply work to smaller firms</td></tr>
+<tr><td><span class="tkr">Airbus</span></td><td>Aerospace</td><td><span class="up-badge">$1.5bn a year</span></td><td>Sourced from India across more than a hundred suppliers, cited as the prize behind the accreditation</td></tr>
+<tr><td><span class="tkr">Paras Defence</span></td><td>Defence</td><td><span class="up-badge">10% upper circuit</span></td><td>Locked at the daily price limit</td></tr>
+
+<tr><td class="grp" colspan="4">India, market structure and corporate actions</td></tr>
+<tr><td><span class="tkr">Paytm</span></td><td>Fintech</td><td><span class="down-badge">4.98% block</span></td><td>Block trade proposed by Resilient Asset Management under an agreement with Antfin. Demand reported weak, additional allotment not exercised</td></tr>
+<tr><td><span class="tkr">Federal Bank</span></td><td>Banking</td><td><span class="flat-badge">39% vs 11%</span></td><td>Three year share price growth against three year profit growth, on an unchanged return on capital</td></tr>
+<tr><td><span class="tkr">HEG</span></td><td>Graphite</td><td><span class="flat-badge">Scheme sanctioned</span></td><td>NCLT approved the composite demerger and the Bhilwara Energy amalgamation</td></tr>
+<tr><td><span class="tkr">Vintage Coffee</span></td><td>Food processing</td><td><span class="down-badge">PE 50 to 26</span></td><td>Multiple roughly halved with new capacity still coming</td></tr>
+<tr><td><span class="tkr">Kirloskar Pneumatic</span></td><td>Engineering</td><td><span class="flat-badge">Share split</span></td><td>Corporate action in the window</td></tr>
+<tr><td><span class="tkr">Hexaware Technologies</span></td><td>IT services</td><td><span class="flat-badge">Lock-in expiry</span></td><td>Shares released from lock-in. Also appears on the one year decline list</td></tr>
+<tr><td><span class="tkr">BPCL</span></td><td>Refining</td><td><span class="flat-badge">Fund raising</span></td><td>Announced alongside Balkrishna Industries in the same session</td></tr>
+<tr><td><span class="tkr">SPR Auto Technologies</span></td><td>Auto components</td><td><span class="flat-badge">Rs 1,000 cr QIP</span></td><td>Institutional share sale launched. A QIP raises cash and dilutes existing holders</td></tr>
+<tr><td><span class="tkr">MCX</span></td><td>Exchanges</td><td><span class="flat-badge">Rs 200 cr</span></td><td>Planned investment to launch separate coal and minerals exchanges, with licences sought and units already incorporated</td></tr>
+<tr><td><span class="tkr">Sunshine Pictures</span></td><td>Media</td><td><span class="flat-badge">IPO opening</span></td><td>Promoter backed listing opening in the window</td></tr>
+<tr><td><span class="tkr">Rezolv</span></td><td>Lending technology</td><td><span class="up-badge">$12.5mn</span></td><td>Series A led by Norwest with Vertex Ventures South East Asia and India, and 3one4 Capital participating</td></tr>
+
+<tr><td class="grp" colspan="4">India, consumption and services</td></tr>
+<tr><td><span class="tkr">BMW India</span></td><td>Autos</td><td><span class="up-badge">+54%</span></td><td>Certified pre-owned sales in the first half against a luxury market up about 4%, helped by three price increases on new models</td></tr>
+<tr><td><span class="tkr">Philips India</span></td><td>Consumer health</td><td><span class="up-badge">Rs 1,000 cr target</span></td><td>Personal health revenue target for FY27, with the segment growing 6.5%, twice the pace of the broader market</td></tr>
+<tr><td><span class="tkr">IndiGo</span></td><td>Aviation</td><td><span class="down-badge">Traffic falling</span></td><td>Domestic traffic down 9% and international down 6% in August against Brent at $91.4, described as a double squeeze</td></tr>
+<tr><td><span class="tkr">Ather Energy</span></td><td>Electric vehicles</td><td><span class="flat-badge">29 August</span></td><td>New product teased for launch at its community day</td></tr>
+<tr><td><span class="tkr">HDFC Bank</span></td><td>Banking</td><td><span class="down-badge">Down 20-40%</span></td><td>Named on the one year decline list alongside much of conventional large cap India</td></tr>
+<tr><td><span class="tkr">TCS</span></td><td>IT services</td><td><span class="down-badge">Down 20-40%</span></td><td>On the same one year decline list, with the pricing model for headcount based services under open question</td></tr>
+<tr><td><span class="tkr">Wipro</span></td><td>IT services</td><td><span class="down-badge">Down 20-40%</span></td><td>On the same list, separate from its electronic materials arm winning scheme money</td></tr>
+<tr><td><span class="tkr">ITC</span></td><td>Consumer</td><td><span class="down-badge">Down 20-40%</span></td><td>On the one year decline list, with ITC Hotels also named</td></tr>
+<tr><td><span class="tkr">Dabur India</span></td><td>Consumer</td><td><span class="down-badge">Down 20-40%</span></td><td>On the one year decline list</td></tr>
+<tr><td><span class="tkr">Shree Cement</span></td><td>Cement</td><td><span class="down-badge">Down 20-40%</span></td><td>On the one year decline list, with Ambuja Cements also named</td></tr>
+<tr><td><span class="tkr">Swiggy</span></td><td>Internet</td><td><span class="down-badge">Down 20-40%</span></td><td>On the one year decline list</td></tr>
+<tr><td><span class="tkr">Rail Vikas Nigam</span></td><td>Infrastructure</td><td><span class="down-badge">Down 20-40%</span></td><td>On the one year decline list, with IRCTC and IRFC also named</td></tr>
+<tr><td><span class="tkr">Jio Financial</span></td><td>Financials</td><td><span class="down-badge">Down 20-40%</span></td><td>On the one year decline list, with Bajaj Housing and HDFC Life also named</td></tr>
+
+<tr><td class="grp" colspan="4">Global, AI and semiconductors</td></tr>
+<tr><td><span class="tkr">Anthropic</span></td><td>AI</td><td><span class="up-badge">$65bn run rate</span></td><td>Up from about $9bn at end 2025. Quarterly revenue $11.5bn against $787mn a year earlier. Over 40% of revenue now arrives through other platforms</td></tr>
+<tr><td><span class="tkr">Nvidia</span></td><td>Semiconductors</td><td><span class="flat-badge">$105bn</span></td><td>Confirmed backing for a 4.25 GW Ohio data centre after a larger figure circulated. Separately investing $1.5bn into SB Energy. Options price a 0.75% daily move around results</td></tr>
+<tr><td><span class="tkr">OpenAI</span></td><td>AI</td><td><span class="flat-badge">12 to 16 GW</span></td><td>Existing and planned Nvidia compute commitments through 2030, put at about $600bn. Cut one model price 50% on two developer platforms. Excluded by name from French government plans</td></tr>
+<tr><td><span class="tkr">SB Energy</span></td><td>Energy infrastructure</td><td><span class="flat-badge">4.25 GW</span></td><td>Ohio campus to exclusively host Nvidia compute, initial deployment put at $150bn to $200bn of equipment</td></tr>
+<tr><td><span class="tkr">Mistral</span></td><td>AI</td><td><span class="up-badge">Government pick</span></td><td>French government intends to hire sovereign AI companies. Has adopted a Chinese model as the core of its latest release</td></tr>
+<tr><td><span class="tkr">DeepSeek</span></td><td>AI</td><td><span class="up-badge">11x cheaper</span></td><td>An open model beat a leading closed model on an agent benchmark at roughly a eleventh of the cost, using repeated self verification</td></tr>
+<tr><td><span class="tkr">YMTC</span></td><td>Memory</td><td><span class="up-badge">14% share</span></td><td>Now the world's third biggest flash memory supplier</td></tr>
+<tr><td><span class="tkr">SpaceX</span></td><td>Space</td><td><span class="flat-badge">10 GW by 2027</span></td><td>Target described as within reach with sites identified for the remaining capacity</td></tr>
+<tr><td><span class="tkr">Cursor</span></td><td>Developer tools</td><td><span class="flat-badge">Origin live</span></td><td>Code hosting platform launched, syncing repositories from GitHub</td></tr>
+<tr><td><span class="tkr">Razorpay</span></td><td>Payments</td><td><span class="up-badge">4bn transactions</span></td><td>Launched a payments foundation model built with Nvidia and AWS on 3 trillion data points, aimed at cutting failed payments</td></tr>
+<tr><td><span class="tkr">Baidu</span></td><td>Internet</td><td><span class="down-badge">-6%</span></td><td>Fifth quarter of free cash outflow in six on soaring capital spending, with revenue short of estimates</td></tr>
+<tr><td><span class="tkr">Fabrinet</span></td><td>Optical components</td><td><span class="down-badge">-9%</span></td><td>Datacom sales disappointed</td></tr>
+
+<tr><td class="grp" colspan="4">Global, macro, credit and consumer</td></tr>
+<tr><td><span class="tkr">Nike</span></td><td>Consumer</td><td><span class="down-badge">-78%</span></td><td>Lowest since September 2014, with more than $200bn of market value gone from the 2021 peak</td></tr>
+<tr><td><span class="tkr">Klarna</span></td><td>Consumer credit</td><td><span class="down-badge">$940-980mn</span></td><td>Quarterly revenue guidance against an estimate of $1.11bn</td></tr>
+<tr><td><span class="tkr">Jane Street</span></td><td>Trading</td><td><span class="down-badge">-$15bn</span></td><td>July loss, the firm's first down month in a decade</td></tr>
+<tr><td><span class="tkr">Glencore</span></td><td>Commodities</td><td><span class="up-badge">H1 above FY25</span></td><td>Earned more in the first half of this year than in all of last year</td></tr>
+<tr><td><span class="tkr">Cisco</span></td><td>Networking</td><td><span class="flat-badge">99% of FCF</span></td><td>Returned $12.7bn to shareholders across the year against free cash flow of $12.8bn, down from a $19bn peak three years ago</td></tr>
+<tr><td><span class="tkr">Home Depot</span></td><td>Retail</td><td><span class="up-badge">+2%</span></td><td>Results beat, with small projects offsetting a renovation downturn</td></tr>
+<tr><td><span class="tkr">Meta</span></td><td>Internet</td><td><span class="down-badge">-1%</span></td><td>Multistate trial over youth mental health began</td></tr>
+<tr><td><span class="tkr">Uber</span></td><td>Mobility</td><td><span class="flat-badge">1mn a day</span></td><td>Drone delivery target with Zipline</td></tr>
+<tr><td><span class="tkr">Disney</span></td><td>Media</td><td><span class="up-badge">13% margin</span></td><td>Streaming margin cited by the chief executive, with international scale still growing</td></tr>
+<tr><td><span class="tkr">Alphabet</span></td><td>Internet</td><td><span class="down-badge">Bond near 89</span></td><td>Its 2126 maturity bond trading well below par, put at about 140 fair value were thirty year yields to fall to 4%</td></tr>
+<tr><td><span class="tkr">Apple</span></td><td>Consumer technology</td><td><span class="down-badge">Duration hit</span></td><td>Its 2060 bond named in the same long duration repricing. Separately conceded App Store regulation is weighing on a services business above $100bn</td></tr>
+<tr><td><span class="tkr">Amylyx Pharmaceuticals</span></td><td>Pharma</td><td><span class="up-badge">+26%</span></td><td>Late stage trial met its primary endpoint</td></tr>
+<tr><td><span class="tkr">Abercrombie &amp; Fitch</span></td><td>Retail</td><td><span class="down-badge">-2%</span></td><td>Downgraded to market perform after a rally</td></tr>
+<tr><td><span class="tkr">Norwegian Cruise</span></td><td>Leisure</td><td><span class="down-badge">-2%</span></td><td>Downgraded to neutral on balance sheet cash requirements</td></tr>
+<tr><td><span class="tkr">Bath &amp; Body Works</span></td><td>Retail</td><td><span class="up-badge">+3%</span></td><td>Upgraded to buy on an earnings beat and product launch commentary</td></tr>
+</table>
+
+
+<div class="digest-footer">
+<div class="foot-brand">
+<img src="data:image/png;base64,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" alt="Normal Guy">
+<div><div style="font-size:11px;font-weight:700;color:var(--text);text-transform:uppercase;letter-spacing:.5px;line-height:1.3">Normal Guy</div><div style="font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px">Intelligence Digest — August 17-18, 2026</div></div>
+</div>
+<p style="color:var(--text);font-size:13.4px;margin:0"><b>Please read this before you use anything above.</b> This is a daily educational newsletter written for one small group of readers, nothing more. It is not research sold to anybody, it is not a service and it is not a product. <b>Nothing here is a recommendation to buy, sell or hold anything</b>, and where something is labelled bullish, bearish or mixed that describes the mood of the material that was read rather than a view on the company or advice to you. Please keep it private and do not forward, post, publish or quote it outside the group. It is generated with the help of AI, so numbers can be misread and an original source can simply be wrong. <b>If anything looks out of place, check it yourself before acting on it</b>, and speak to a registered adviser before making any financial decision.</p>
+</div>
+
+</div><!-- end .main -->
+
+<script>
+(function(){
+var t=document.getElementById('themeBtn'),r=document.documentElement;
+function set(m){r.setAttribute('data-theme',m);t.textContent=m==='dark'?'☀️':'🌙';try{localStorage.setItem('digest-theme',m)}catch(e){}}
+t.addEventListener('click',function(){set(r.getAttribute('data-theme')==='dark'?'light':'dark')});
+try{var s=localStorage.getItem('digest-theme');if(s)set(s)}catch(e){}
+})();
+</script>
+</body>
+</html>
